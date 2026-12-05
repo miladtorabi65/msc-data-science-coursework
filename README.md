@@ -6,7 +6,7 @@ A collection of individual and collaborative projects completed during my MSc in
 
 | Project | Focus | Methods and tools |
 | --- | --- | --- |
-| [Bayesian Railway Safety](./bayesian-railway-safety/) | Exposure-adjusted railway accident rates in 27 European countries, 2010–2024 | R, JAGS, Python, hierarchical Bayesian models, MCMC, predictive checks |
+| [Bayesian Railway Safety](/.statistics/bayesian-modelling-railway-safety) | Exposure-adjusted railway accident rates in 27 European countries, 2010–2024 | R, JAGS, Python, hierarchical Bayesian models, MCMC, predictive checks |
 | [Eye-Disease Classification](./computer-vision/) | Four-class medical image classification and exploratory self-supervised learning | PyTorch, ResNet18, EfficientNet-B0, DenseNet121, DINO, SimCLR |
 | [Network Medicine: Renal Cell Carcinoma](./bioinformatics-and-networked-medicine/renal-cell-carcinoma/) | Disease-gene prioritisation and exploratory drug repurposing | Python, NetworkX, DIAMOnD, DiaBLE, random walk with restart, enrichment analysis |
 | [Network Medicine: Steatohepatitis (NASH)](./bioinformatics-and-networked-medicine/non-alcoholic%20steatohepatitis-%28NASH%29/) | Protein–protein interaction networks and candidate gene and drug identification | Python, NetworkX, graph diffusion, enrichment analysis |
