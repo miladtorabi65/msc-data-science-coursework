@@ -6,24 +6,24 @@ A collection of individual and collaborative projects completed during my MSc in
 
 | Project | Focus | Methods and tools |
 | --- | --- | --- |
-| [Bayesian Railway Safety](/.statistics/bayesian-modelling-railway-safety) | Exposure-adjusted railway accident rates in 27 European countries, 2010–2024 | R, JAGS, Python, hierarchical Bayesian models, MCMC, predictive checks |
-| [Eye-Disease Classification](./computer-vision/) | Four-class medical image classification and exploratory self-supervised learning | PyTorch, ResNet18, EfficientNet-B0, DenseNet121, DINO, SimCLR |
+| [Bayesian Railway Safety](./statistics/bayesian-modelling-railway-safety/) | Exposure-adjusted railway accident rates in 27 European countries, 2010–2024 | R, JAGS, Python, hierarchical Bayesian models, MCMC, predictive checks |
+| [Eye-Disease Classification](./computer-vision/eye-disease-classification/) | Four-class medical image classification and exploratory self-supervised learning | PyTorch, ResNet18, EfficientNet-B0, DenseNet121, DINO, SimCLR |
 | [Network Medicine: Renal Cell Carcinoma](./bioinformatics-and-networked-medicine/renal-cell-carcinoma/) | Disease-gene prioritisation and exploratory drug repurposing | Python, NetworkX, DIAMOnD, DiaBLE, random walk with restart, enrichment analysis |
-| [Network Medicine: Steatohepatitis (NASH)](./bioinformatics-and-networked-medicine/non-alcoholic%20steatohepatitis-%28NASH%29/) | Protein–protein interaction networks and candidate gene and drug identification | Python, NetworkX, graph diffusion, enrichment analysis |
-| [Character-Level Language Modelling](./neural-networks-for-data-science/) | Recurrent language modelling on the Penn Treebank dataset | JAX, recurrent neural networks, autoregressive decoding, beam search |
-| [Movie Recommendation and User Clustering](./algorithmic-methods-of-data-mining/hw-04/) | Approximate similarity search and user segmentation | MinHash, locality-sensitive hashing, PCA, K-means, DBSCAN |
-| [Academic Citation and Collaboration Networks](./algorithmic-methods-of-data-mining/hw-05/) | Analysis of paper citations and author collaborations | Graph construction, centrality, shortest paths, community analysis |
+| [Network Medicine: Steatohepatitis (NASH)](./bioinformatics-and-networked-medicine/steatohepatitis/) | Protein–protein interaction networks and candidate gene and drug identification | Python, NetworkX, graph diffusion, enrichment analysis |
+| [Character-Level Language Modelling](./neural-networks/character-level-language-modelling/) | Recurrent language modelling on the Penn Treebank dataset | JAX, recurrent neural networks, autoregressive decoding, beam search |
+| [Movie Recommendation and User Clustering](./algorithmic-methods-of-data-mining/movie-recommendation-clustering/) | Approximate similarity search and user segmentation | MinHash, locality-sensitive hashing, PCA, K-means, DBSCAN |
+| [Academic Citation and Collaboration Networks](./algorithmic-methods-of-data-mining/citation-collaboration-networks/) | Analysis of paper citations and author collaborations | Graph construction, centrality, shortest paths, community analysis |
 
 ## Additional coursework
 
 | Project | Focus |
 | --- | --- |
-| [Master's Programme Search Engine](./algorithmic-methods-of-data-mining/hw-03/) | Web scraping, inverted indices, conjunctive queries and ranking of master's programmes |
-| [MLP for Age Regression](./optimization-methods-for-data-science/) | Neural network implementation from scratch, backpropagation, L-BFGS-B optimisation and hyperparameter tuning |
-| [Relational and Document Databases](./data-management-for-data-science/) | PostgreSQL, database design, SQL queries, MongoDB and data transformation |
-| [Diabetes Prediction](./fundamental-of-data-science/) | Exploratory analysis and supervised machine learning methods |
-| [Book and Author Data Analysis](./algorithmic-methods-of-data-mining/hw-02/) | Exploratory data analysis, statistical analysis, shell scripting and AWS EC2 coursework |
-| [Python and Algorithmic Exercises](./algorithmic-methods-of-data-mining/hw-01/) | Python fundamentals, data structures and problem solving |
+| [Master's Programme Search Engine](./algorithmic-methods-of-data-mining/masters-programme-search-engine/) | Web scraping, inverted indices, conjunctive queries and ranking of master's programmes |
+| [MLP for Age Regression](./optimization-methods/mlp-age-regression/) | Neural network implementation from scratch, backpropagation, L-BFGS-B optimisation and hyperparameter tuning |
+| [Relational and Document Databases](./data-management/relational-databases/) | PostgreSQL, database design, SQL queries, MongoDB and data transformation |
+| [Diabetes Prediction](./machine-learning/diabetes-prediction/) | Exploratory analysis and supervised machine learning methods |
+| [Book and Author Data Analysis](./algorithmic-methods-of-data-mining/book-author-data-analysis/) | Exploratory data analysis, statistical analysis, shell scripting and AWS EC2 coursework |
+| [Python and Algorithmic Exercises](./algorithmic-methods-of-data-mining/python-algorithmic-exercises/) | Python fundamentals, data structures and problem solving |
 
 ## Repository organisation
 
