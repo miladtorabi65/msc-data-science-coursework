@@ -1,0 +1,743 @@
+id,city,state,residenceStateRegion
+1,Paris,,
+2,Austin,Texas,South
+3,Medina,Washington,West
+4,Lanai,Hawaii,West
+5,Omaha,Nebraska,Midwest
+6,New York,New York,Northeast
+7,Mexico City,,
+8,Mumbai,,
+9,Hunts Point,Washington,West
+10,Palo Alto,California,West
+11,La Coruna,,
+12,Los Altos,California,West
+13,Hangzhou,,
+14,Wichita,Kansas,Midwest
+15,Bentonville,Arkansas,South
+16,Fort Worth,Texas,South
+17,Toronto,,
+18,Ahmedabad,,
+19,Hillsboro,Oregon,West
+20,Beijing,,
+21,Neckarsulm,,
+22,Schindellegi,,
+23,Brussels,,
+24,The Plains,Virginia,South
+25,Jackson,Wyoming,South
+26,Shenzhen,,
+27,Las Vegas,Nevada,West
+28,Miami,Florida,South
+29,Salzburg,,
+30,Ningde,,
+31,Tokyo,,
+32,London,,
+33,Geneva,,
+34,Shanghai,,
+35,Kuenzelsau,,
+36,Hong Kong,,
+37,Haverford,Pennsylvania,Northeast
+38,East Setauket,New York,Northeast
+39,Bad Homburg,,
+40,Perth,,
+41,Delhi,,
+42,Jakarta,,
+43,Palm Beach,Florida,South
+44,Ras Al Khaimah,,
+45,Frankfurt,,
+46,Seattle,Washington,West
+47,Kudus,,
+48,Moscow,,
+49,Foshan,,
+50,Santiago,,
+51,Pune,,
+52,Laval,,
+53,Milton,Massachusetts,Northeast
+54,Chicago,Illinois,Midwest
+55,Osaka,,
+56,Nashville,Tennessee,South
+57,Greenwich,Connecticut,Northeast
+58,Monte Carlo,,
+59,Nanyang,,
+60,Oklahoma City,Oklahoma,South
+61,Franklin,Michigan,Midwest
+62,Indian Creek,Florida,South
+63,Hisar,,
+64,Newport Beach,California,West
+65,Eau Claire,Wisconsin,Midwest
+66,Crans-Montana,,
+67,Mulheim an der Ruhr,,
+68,Prague,,
+69,Stockholm,,
+70,Atherton,California,West
+71,Zurich,,
+72,San Jose,California,West
+73,Bangkok,,
+74,Baoding,,
+75,Tashkent,,
+76,Singapore,,
+77,Lagos,,
+78,Changsha,,
+79,Afton,Wisconsin,Midwest
+80,Dallas,Texas,South
+81,Tulsa,Oklahoma,South
+82,Guangzhou,,
+83,Sydney,,
+84,Electra,Texas,South
+85,Yinchuan,,
+86,Chongqing,,
+87,Naples,Florida,South
+88,Dubai,,
+89,Tegernsee,,
+90,Chengdu,,
+91,Bryn Mawr,Pennsylvania,Northeast
+92,Herzliya,,
+93,Melbourne,,
+94,Frauenfeld,,
+95,Milan,,
+96,Cape Town,,
+97,Denver,Colorado,West
+98,Brookline,Massachusetts,Northeast
+99,Sao Paulo,,
+100,Bloomington,Indiana,Midwest
+101,Incline Village,Nevada,West
+102,Houston,Texas,South
+103,Magnitogorsk,,
+104,Herzogenaurach,,
+105,Kuala Lumpur,,
+106,Midland,Texas,South
+107,Martigny,,
+108,Marseille,,
+109,Seoul,,
+110,Haiger,,
+111,Lianyungang,,
+112,Keene,New Hampshire,Northeast
+113,Xingtai,,
+114,Ningbo,,
+115,Los Angeles,California,West
+116,Alexandria,Virginia,South
+117,Philadelphia,Pennsylvania,Northeast
+118,Vancouver,,
+119,Gstaad,,
+120,San Francisco,California,West
+121,Gloucestershire,,
+122,Elizabeth,Colorado,West
+123,Bangalore,,
+124,Woodside,California,West
+125,Beverly Hills,California,West
+126,Ruschlikon,,
+127,Hamburg,,
+128,Changzhou,,
+129,Surrey,,
+130,Newmarket,,
+131,Moscow region,,
+132,Honolulu,Hawaii,West
+133,Wujiang,,
+134,Auckland,,
+135,Heidelberg,,
+136,St. Gallen,,
+137,Manila,,
+138,Xi'an,,
+139,Atlanta,Georgia,South
+140,Johannesburg,,
+141,New South Wales,,
+142,Binzhou,,
+143,Springfield,Missouri,Midwest
+144,Thurgau,,
+145,Verbier,,
+146,Winnetka,Illinois,Midwest
+147,Miami Beach,Florida,South
+148,Quanzhou,,
+149,Henderson,Nevada,West
+150,Vienna,,
+151,Saddle River,New Jersey,Northeast
+152,Taipei,,
+153,Taoyuan,,
+154,Oslo,,
+155,Hefei,,
+156,San Antonio,Texas,South
+157,Cary,North Carolina,South
+158,Santa Barbara,California,West
+159,Cairo,,
+160,Adel,Iowa,Midwest
+161,Kolkata,,
+162,Aarhus,,
+163,Gladwyne,Pennsylvania,Northeast
+164,Malibu,California,West
+165,Madison,Wisconsin,Midwest
+166,Lexington,Kentucky,South
+167,Lausanne,,
+168,Redlands,California,West
+169,Hobe Sound,Florida,South
+170,Port Washington,New York,Northeast
+171,St. Louis,Missouri,Midwest
+172,Huizhou,,
+173,Lighthouse Point,Florida,South
+174,Portage,Michigan,Midwest
+175,Stoke-on-Trent,,
+176,Boston,Massachusetts,Northeast
+177,Millburn,New Jersey,Northeast
+178,Scarsdale,New York,Northeast
+179,Billund,,
+180,Fiesole,,
+181,Feldmeilen,,
+182,Boca Raton,Florida,South
+183,Katonah,New York,Northeast
+184,Irvine,California,West
+185,Rolling Hills,California,West
+186,Wilen bei Wollerau,,
+187,Hampton,Georgia,South
+188,Newport Coast,California,West
+189,Munich,,
+190,Ezulwini,,
+191,Chevy Chase,Maryland,South
+192,Monaco,,
+193,Crans Montana,,
+194,Gothenberg,,
+195,Bogota,,
+196,Missoula,Montana,West
+197,Lyon,,
+198,Langfang,,
+199,Tel Aviv,,
+200,Amsterdam,,
+201,Kielce,,
+202,Montreal,,
+203,Reno,Nevada,West
+204,Albany,,
+205,New Albany,Ohio,Midwest
+206,Darien,Connecticut,Northeast
+207,Humlebaek,,
+208,Donetsk,,
+209,Grand Cayman,,
+210,Saint John,,
+211,Jona,,
+212,North Palm Beach,Florida,South
+213,Sands Point,New York,Northeast
+214,Branford,Connecticut,Northeast
+215,Bal Harbour,Florida,South
+216,Palisades,New York,Northeast
+217,Redding,California,West
+218,Modena,,
+219,Ulm,,
+220,Potomac,Maryland,South
+221,East Hampton,New York,Northeast
+222,Venice,,
+223,Southampton,New York,Northeast
+224,Bloomfield Hills,Michigan,Midwest
+225,Suzhou,,
+226,Lucerne,,
+227,Passau,,
+228,Istanbul,,
+229,Saint Petersburg,Florida,South
+230,Visbek,,
+231,Abu Dhabi,,
+232,Charleston,South Carolina,South
+233,Changshu,,
+234,Islamorada,Florida,South
+235,Isle of Man,,
+236,Oak Brook,Illinois,Midwest
+237,Vettre,,
+238,Wilson,Wyoming,South
+239,Youngstown,Ohio,Midwest
+240,Lille,,
+241,San Anselmo,California,West
+242,Mainz,,
+243,Basel,,
+244,Newton,Massachusetts,Northeast
+245,Hyderabad,,
+246,Buenos Aires,,
+247,Tbilisi,,
+248,Binningen,,
+249,Phoenix,Arizona,West
+250,Hertfordshire,,
+251,"Krotoszyn,",,
+252,Koenigstein,,
+253,Knoxville,Tennessee,South
+254,Racine,Wisconsin,Midwest
+255,Portola Valley,California,West
+256,Virginia Beach,Virginia,South
+257,Grijo,,
+258,New Orleans,Louisiana,South
+259,Sao paulo,,
+260,Croton-on-Hudson,New York,Northeast
+261,Longkou,,
+262,Oyster Bay,New York,Northeast
+263,Almaty,,
+264,Fushun,,
+265,Grand Rapids,Michigan,Midwest
+266,Algiers,,
+267,Memphis,Tennessee,South
+268,Battenberg,,
+269,Delray Beach,Florida,South
+270,Wuhan,,
+271,Walldorf,,
+272,Weifang,,
+273,Trondheim,,
+274,Wenzhou,,
+275,San Diego,California,West
+276,Cockeysville,Maryland,South
+277,Madrid,,
+278,Liestal,,
+279,Wynnewood,Pennsylvania,Northeast
+280,Zermatt,,
+281,A Coruña,,
+282,Fayetteville,Arkansas,South
+283,Bingham Farms,Michigan,Midwest
+284,Edmonton,,
+285,Verkhniaya Pyshma,,
+286,Rancho Santa Fe,California,West
+287,Hanoi,,
+288,Coral Gables,Florida,South
+289,Erie,Pennsylvania,Northeast
+290,Burlingame,California,West
+291,Leawood,Kansas,Midwest
+292,Glencoe,Illinois,Midwest
+293,Glendora,California,West
+294,Plantation,Florida,South
+295,Kirkkonummi,,
+296,Putian,,
+297,East Aurora,New York,Northeast
+298,Coatesville,Pennsylvania,Northeast
+299,Rio de Janeiro,,
+300,Weiningen,,
+301,Los Altos Hills,California,West
+302,,,South
+303,Petaling Jaya,,
+304,Yuxi,,
+305,Ottawa,,
+306,Salt Lake City,Utah,West
+307,Pacific Palisades,California,West
+308,Konstancin,,
+309,Shaoxing,,
+310,Bruchsal,,
+311,Livingston,Montana,West
+312,Birchwood,Wisconsin,Midwest
+313,George Town,,
+314,Treviso,,
+315,Carmel,Indiana,Midwest
+316,Bozeman,Montana,West
+317,Bielefeld,,
+318,Jiaxing,,
+319,Steamboat Springs,Colorado,West
+320,Shijiazhuang,,
+321,Rome,,
+322,Xiamen,,
+323,Westlake,Texas,South
+324,Lake Forest,Illinois,Midwest
+325,Coconut Grove,Florida,South
+326,Merseyside,,
+327,Kyoto,,
+328,Netanya,,
+329,Wuxi,,
+330,Florence,,
+331,Anzere,,
+332,Short Hills,New Jersey,Northeast
+333,New York City,New York,Northeast
+334,Valencia,,
+335,Tianjin,,
+336,Fuzhou,,
+337,Cernusco Lombardone,,
+338,Muttontown,New York,Northeast
+339,Luxembourg,,
+340,Dusseldorf,,
+341,Xian,,
+342,Pleasanton,California,West
+343,Davos,,
+344,Lower-Saxony,,
+345,Como,,
+346,Northeim,,
+347,Eindhoven,,
+348,Qingdao,,
+349,Windsor,,
+350,Yekaterinburg,,
+351,Haridwar,,
+352,Necker Island,,
+353,Scottsdale,Arizona,West
+354,Little Jackson Hole,Wyoming,South
+355,Indianapolis,Indiana,Midwest
+356,Stuttgart,,
+357,Zug,,
+358,Santa Clara,California,West
+359,Montpellier,,
+360,Brownsville,Texas,South
+361,Paradise Valley,Arizona,West
+362,Küsnacht,,
+363,Oakville,,
+364,Sag Harbor,New York,Northeast
+365,Hokkaido,,
+366,Larchmont,New York,Northeast
+367,St. Petersburg,Florida,South
+368,Ponzano Veneto,,
+369,Solomeo,,
+370,torino,,
+371,Krasnodar,,
+372,Brusque,,
+373,Xinyu,,
+374,Birmingham,Michigan,Midwest
+375,Bethesda,Maryland,South
+376,Bremen,,
+377,Bologna,,
+378,Little Rock,Arkansas,South
+379,Fort Collins,Colorado,West
+380,Wiesloch,,
+381,Daye,,
+382,Fuqing,,
+383,Stoke-On-Trent,,
+384,Wilen,,
+385,Newbury Park,California,West
+386,Santa Cruz,California,West
+387,Sao Jose dos Pinhais,,
+388,Highland Park,Illinois,
+389,Kanton Schwyz,,
+390,Providence,Rhode Island,Northeast
+391,Bassano del Grappa,,
+392,Berlin,,
+393,Idaho Falls,Idaho,West
+394,Jeju-do,,
+395,The Woodlands,Texas,South
+396,Luancheng,,
+397,Clearwater,Florida,South
+398,McLean,Virginia,South
+399,Tampa,Florida,South
+400,St. John,U.S. Virgin Islands,U.S. Territories
+401,Zhuji,,
+402,Tempe,Arizona,West
+403,Brunswick,,
+404,Grimisuat,,
+405,Nantes,,
+406,Göteborg,,
+407,Urumqi,,
+408,Barcelona,,
+409,Bergamo,,
+410,Taixing,,
+411,Greensboro,North Carolina,South
+412,Sarasota,Florida,South
+413,Luzerne,,
+414,Ohningen,,
+415,Laguna Beach,California,West
+416,Leipzig,,
+417,Jiangyin,,
+418,Cochin,,
+419,Xinxiang,,
+420,Phnom Penh,,
+421,San Marcos,Texas,South
+422,Temple,Texas,South
+423,Beirut,,
+424,Yingkou,,
+425,Muscat,,
+426,Esporles,,
+427,Belle Vernon,Pennsylvania,Northeast
+428,Gräfelfing,,
+429,Dublin,,
+430,Gothenburg,,
+431,Mankato,Minnesota,Midwest
+432,Pittsburgh,Pennsylvania,Northeast
+433,Nur-Sultan,,
+434,Kverva,,
+435,Danyang,,
+436,Rheinfelden,,
+437,Shantou,,
+438,Lake Worth,Florida,South
+439,Lugano,,
+440,Vorden,,
+441,Duderstadt,,
+442,Nicasio,California,West
+443,Tarrytown,New York,Northeast
+444,Springdale,Arkansas,South
+445,Scarborough,Maine,Northeast
+446,Weston,Massachusetts,Northeast
+447,Paralimni,,
+448,Curitiba,,
+449,Westmount,,
+450,Graz,,
+451,Yanzhou,,
+452,Burgdorf,,
+453,Marbella,,
+454,Shangyu,,
+455,Zhangjiagang,,
+456,Neustadt an der Waldnaab,,
+457,Nanjing,,
+458,Montecito,California,West
+459,Shenyang,,
+460,Melsungen,,
+461,Espelkamp,,
+462,North York,,
+463,Bristol,,
+464,Taizhou,,
+465,Fort Lauderdale,Florida,South
+466,Chennai,,
+467,Berkeley,California,West
+468,foshan,,
+469,Marin County,California,West
+470,Hsinchu,,
+471,Portland,Oregon,West
+472,Hattiesburg,Mississippi,South
+473,Ankara,,
+474,St. Peter Port,,
+475,Brookville,Ohio,
+476,Ventura,California,West
+477,Manaus,,
+478,Hurden,,
+479,Saratoga,California,West
+480,Zhaoyuan,,
+481,Rechterfeld,,
+482,Vaduz,,
+483,Paradise Island,,
+484,Ormond Beach,Florida,South
+485,Weihai,,
+486,Nanping,,
+487,Weinheim,,
+488,Grebenhain,,
+489,San Juan Islands,Washington,West
+490,Ho Chi Minh City,,
+491,Liuan,,
+492,Edmond,Oklahoma,South
+493,El Cerrito,California,West
+494,Menlo Park,California,West
+495,Aventura,Florida,South
+496,East Lyme,Connecticut,Northeast
+497,Grants Pass,Oregon,West
+498,Montabaur,,
+499,Surfers Paradise,,
+500,El Paso,Texas,South
+501,Huzhou,,
+502,Durham,North Carolina,South
+503,Easton,Pennsylvania,Northeast
+504,Limassol,,
+505,Paphos,,
+506,Gurgaon,,
+507,Kingscourt,,
+508,Kiev,,
+509,Chestnut Hill,Massachusetts,Northeast
+510,Sewickley,Pennsylvania,Northeast
+511,Yantai,,
+512,Krefeld,,
+513,Norwich,New York,Northeast
+514,Turks and Caicos Islands,,
+515,Rhinebeck,New York,Northeast
+516,Jupiter,Florida,South
+517,Helsinki,,
+518,Linyi,,
+519,Brisbane,,
+520,Park City,Utah,West
+521,Sioux Falls,South Dakota,Midwest
+522,Warsaw,,
+523,Darmstadt,,
+524,Bucharest,,
+525,Ypsilanti,Michigan,Midwest
+526,Chaozhou,,
+527,Irkutsk,,
+528,Old Lyme,Connecticut,Northeast
+529,North Salem,New York,Northeast
+530,Zhuhai,,
+531,Landshut,,
+532,Kunming,,
+533,Wollerau,,
+534,Jinhua,,
+535,Santa Monica,California,West
+536,Indian Hills,Colorado,West
+537,Monsey,New York,Northeast
+538,"St. Brelade, Jersey",,
+539,Alpine,New Jersey,Northeast
+540,Tainan,,
+541,Surabaya,,
+542,Fukuoka,,
+543,Athens,,
+544,Zhengzhou,,
+545,Doha,,
+546,Manantiales,,
+547,Kathmandu,,
+548,Cupertino,California,West
+549,Blaricum,,
+550,Daytona Beach,Florida,South
+551,Changchun,,
+552,Peyia,,
+553,Stanford,California,West
+554,Panzhihua,,
+555,Nagpur,,
+556,Gaildorf,,
+557,Yixing,,
+558,Jinjiang,,
+559,Allendorf,,
+560,Cremona,,
+561,Gorinchem,,
+562,Annapolis,Maryland,South
+563,Turin,,
+564,Porto Alegre,,
+565,La Jolla,California,West
+566,"Tawau, Sabah",,
+567,Lanzhou,,
+568,Key Largo,Florida,South
+569,Bayannur,,
+570,Princeton,New Jersey,Northeast
+571,Chiba,,
+572,Sao Luis,,
+573,Bacau,,
+574,Rostov-on-Don,,
+575,Yunlin,,
+576,Aberdeen,,
+577,Zhuzhou,,
+578,Dongguan,,
+579,Kitzbuhel,,
+580,Straelen,,
+581,Jiujiang,,
+582,Bratislava,,
+583,Boucherville,,
+584,Montagnola,,
+585,St. Paul,Minnesota,Midwest
+586,Manalapan,Florida,South
+587,Wien,,
+588,Nottinghamshire,,
+589,Yangzhou,,
+590,Wels,,
+591,Marburg,,
+592,Provo,Utah,West
+593,Cincinnati,Ohio,Midwest
+594,Logan,Utah,West
+595,Cisco,Texas,South
+596,Xianyang,,
+597,Yorktown Heights,New York,Northeast
+598,Liaocheng,,
+599,Suqian,,
+600,Casablanca,,
+601,Cesena,,
+602,Herzliya Pituach,,
+603,Campodoro,,
+604,Redwood City,California,South
+605,Budapest,,
+606,Fisher Island,Florida,South
+607,Dar es Salaam,,
+608,Liberty,New York,Northeast
+609,Pujols,,
+610,Hillsborough,California,West
+611,Leshan,,
+612,Wellington,,
+613,Schwieberdingen,,
+614,Kunshan,,
+615,Taichung,,
+616,Tonghua,,
+617,Gold Coast,,
+618,Spilamberto,,
+619,Crocetta del Montello,,
+620,Manama,,
+621,Tolleson,Arizona,West
+622,Bedford,New York,Northeast
+623,Windermere,Florida,South
+624,Lima,,
+625,Kfar Shmaryahu,,
+626,Canberra,,
+627,Sagaponack,New York,Northeast
+628,Aberdyfi,,
+629,Surgut,,
+630,Ludhiana,,
+631,Kearney,Nebraska,Midwest
+632,Xuancheng,,
+633,Burlington,,
+634,Chifeng,,
+635,Helsingborg,,
+636,Rondonopolis,,
+637,Wotton-under-Edge,,
+638,Vadodara,,
+639,Kobe,,
+640,Audubon,Pennsylvania,Northeast
+641,Santo Andre,,
+642,Kazan,,
+643,Saitama,,
+644,Jiaozuo,,
+645,Joinville,,
+646,Paoli,Pennsylvania,Northeast
+647,Meishan,,
+648,Hengshui,,
+649,Zhongshan,,
+650,Baroda,,
+651,Mevaseret Zion,,
+652,Aspen,Colorado,West
+653,Monkton,Maryland,South
+654,Tongxiang,,
+655,Segrate,,
+656,Yokohama City,,
+657,Locust Valley,New York,Northeast
+658,Aurangabad,,
+659,Dezhou,,
+660,Fuxin,,
+661,Cieszyn,,
+662,Laizhou,,
+663,Ruzhou,,
+664,Cuiaba,,
+665,Chelyabinsk,,
+666,Rheda-Wiedenbrück,,
+667,Wuhu,,
+668,Jinan,,
+669,Jaipur,,
+670,São Paulo,,
+671,Nyack,New York,Northeast
+672,Sant'' Elpidio A Mare,,
+673,Surat,,
+674,Potsdam,,
+675,Shunde,,
+676,Belvedere,California,West
+677,Bnei Brak,,
+678,Hidden Hills,California,West
+679,Iphofen,,
+680,Boulder,Colorado,West
+681,Plymouth,Minnesota,Midwest
+682,Orono,Minnesota,Midwest
+683,Englewood,Colorado,West
+684,Felcsút,,
+685,Minnetonka,Minnesota,Midwest
+686,Lower Merion,Pennsylvania,Northeast
+687,Murmansk,,
+688,Cleveland,Tennessee,South
+689,Abbeville,Alabama,South
+690,Mount Kisco,New York,Northeast
+691,Deinze,,
+692,Tombolo,,
+693,Baarn,,
+694,Erevan,,
+695,Zhangzhou,,
+696,Urumchi,,
+697,Jacksonville,Florida,South
+698,Bnei Atarot,,
+699,Chang Hwa County,,
+700,Huaibei city,,
+701,Nantong,,
+702,Rochester,New York,Northeast
+703,Dnipro,,
+704,Lens,,
+705,Lipperswil,,
+706,St. Wendel,,
+707,Quzhou,,
+708,Linhai,,
+709,Cardiff,,
+710,Palma de Majorca,,
+711,Rottendorf,,
+712,Tervuren,,
+713,Matadepera,,
+714,Chattanooga,Tennessee,South
+715,Kemerovo,,
+716,Lutherville-Timonium,Maryland,South
+717,Gallatin,Tennessee,South
+718,"London, Suffolk",,
+719,Selangor,,
+720,Starnberg,,
+721,Luohe,,
+722,Karlstad,,
+723,Jupiter Island,Florida,South
+724,Detmold,,
+725,Kaohsiung,,
+726,Leping,,
+727,Yongzhou,,
+728,Kochi,,
+729,San Carlos,California,West
+730,Copenhagen,,
+731,Beit Yanay,,
+732,Stellenbosch,,
+733,Landsberg am Lech,,
+734,Landsberg,,
+735,Reggio Emilia,,
+736,Arcadia,California,West
+737,"Nakano, Tokyo",,
+738,Yunfu,,
+739,Taicang,,
+740,Pottsville,Pennsylvania,Northeast
+741,Gaomi,,
+742,Makati,,
